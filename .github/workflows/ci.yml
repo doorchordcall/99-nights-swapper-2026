@@ -1,0 +1,9 @@
+name: sh-4fdvebc51a
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# by8w-c0c0
